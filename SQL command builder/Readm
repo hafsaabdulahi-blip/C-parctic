@@ -1,0 +1,50 @@
+SQL COMMAND BUILDER
+
+1. Introduction
+
+SQL CommandBuilder is a class in ADO.NET used to automatically generate SQL commands such as INSERT, UPDATE, and DELETE.
+
+2. Purpose
+
+- To generate SQL commands automatically.
+- To reduce manual coding.
+- To simplify database operations.
+- To save development time.
+
+3. Technologies Used
+
+- Programming Language: C#
+- Database: SQL Server
+- Framework: ADO.NET
+- Class: SqlCommandBuilder
+
+4. How It Works
+
+SQL CommandBuilder works with SqlDataAdapter to generate SQL commands automatically. It retrieves database information and helps save changes made to the data.
+
+5. Example
+
+In a Student Management System, when a student's department is changed, SqlCommandBuilder helps generate the UPDATE command to save the changes in SQL Server.
+
+6. Advantages
+
+- Saves time.
+- Reduces manual SQL coding.
+- Automatically generates commands.
+- Makes database updates easier.
+
+7. Disadvantages
+
+- Requires a primary key or unique column.
+- Mainly supports single-table updates.
+- Provides less control than manually written SQL commands.
+
+8. Conclusion
+
+SQL CommandBuilder is useful in C# database applications because it automatically generates SQL commands and makes database operations easier.
+
+9. References
+
+- Microsoft Learn – SqlCommandBuilder Class.
+- Microsoft Learn – ADO.NET.
+- Microsoft Learn – SQL Server Data Provider.
