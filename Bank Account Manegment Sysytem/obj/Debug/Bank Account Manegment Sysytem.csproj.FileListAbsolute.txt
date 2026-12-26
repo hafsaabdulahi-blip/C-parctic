@@ -1,0 +1,10 @@
+C:\Users\HP\Downloads\Bank Account Manegment Sysytem\bin\Debug\Bank Account Manegment Sysytem.exe.config
+C:\Users\HP\Downloads\Bank Account Manegment Sysytem\bin\Debug\Bank Account Manegment Sysytem.exe
+C:\Users\HP\Downloads\Bank Account Manegment Sysytem\bin\Debug\Bank Account Manegment Sysytem.pdb
+C:\Users\HP\Downloads\Bank Account Manegment Sysytem\obj\Debug\Bank Account Manegment Sysytem.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\Bank Account Manegment Sysytem\obj\Debug\Bank_Account_Manegment_Sysytem.Form1.resources
+C:\Users\HP\Downloads\Bank Account Manegment Sysytem\obj\Debug\Bank_Account_Manegment_Sysytem.Properties.Resources.resources
+C:\Users\HP\Downloads\Bank Account Manegment Sysytem\obj\Debug\Bank Account Manegment Sysytem.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\Bank Account Manegment Sysytem\obj\Debug\Bank Account Manegment Sysytem.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\Bank Account Manegment Sysytem\obj\Debug\Bank Account Manegment Sysytem.exe
+C:\Users\HP\Downloads\Bank Account Manegment Sysytem\obj\Debug\Bank Account Manegment Sysytem.pdb
